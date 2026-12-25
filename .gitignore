@@ -1,0 +1,17 @@
+# Local runs and working notes
+.marketharness/
+notes/
+*.db
+*.db-*
+*.sqlite*
+.env
+.env.*
+!.env.example
+
+# Python and editor artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
